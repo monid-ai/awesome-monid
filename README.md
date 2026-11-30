@@ -25,17 +25,17 @@ leaderboard, are at [monid.ai/built-with](https://monid.ai/built-with); that pag
 
 <div align="center">
 
-![projects](https://img.shields.io/badge/projects-123-0016D7?style=flat-square) ![categories](https://img.shields.io/badge/categories-12-0016D7?style=flat-square) ![with a real price tag](https://img.shields.io/badge/with%20a%20real%20price%20tag-15-0016D7?style=flat-square) [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
+![projects](https://img.shields.io/badge/projects-132-0016D7?style=flat-square) ![categories](https://img.shields.io/badge/categories-12-0016D7?style=flat-square) ![with a real price tag](https://img.shields.io/badge/with%20a%20real%20price%20tag-15-0016D7?style=flat-square) [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
 </div>
 
 <div align="center">
 
 <table>
-  <tr><td><a href="#-research--intel">🔎 Research &amp; Intel</a> <sub>18</sub></td><td><a href="#-sales--lead-gen">🎯 Sales &amp; Lead Gen</a> <sub>7</sub></td><td><a href="#-marketing-seo--geo">📈 Marketing, SEO &amp; GEO</a> <sub>6</sub></td></tr>
-  <tr><td><a href="#-commerce--pricing">🛒 Commerce &amp; Pricing</a> <sub>5</sub></td><td><a href="#-social--creator">📱 Social &amp; Creator</a> <sub>7</sub></td><td><a href="#-generative-media">🎬 Generative Media</a> <sub>11</sub></td></tr>
-  <tr><td><a href="#-markets--finance">💹 Markets &amp; Finance</a> <sub>6</sub></td><td><a href="#-local--real-world">🗺️ Local &amp; Real-world</a> <sub>6</sub></td><td><a href="#-agent-skills-mcp--plugins">🧩 Agent Skills, MCP &amp; Plugins</a> <sub>39</sub></td></tr>
-  <tr><td><a href="#-framework-integrations">🔌 Framework Integrations</a> <sub>15</sub></td><td><a href="#-starters--templates">🧰 Starters &amp; Templates</a> <sub>2</sub></td><td><a href="#-tutorials--write-ups">🎓 Tutorials &amp; Write-ups</a> <sub>1</sub></td></tr>
+  <tr><td><a href="#-research--intel">🔎 Research &amp; Intel</a> <sub>18</sub></td><td><a href="#-sales--lead-gen">🎯 Sales &amp; Lead Gen</a> <sub>8</sub></td><td><a href="#-marketing-seo--geo">📈 Marketing, SEO &amp; GEO</a> <sub>6</sub></td></tr>
+  <tr><td><a href="#-commerce--pricing">🛒 Commerce &amp; Pricing</a> <sub>6</sub></td><td><a href="#-social--creator">📱 Social &amp; Creator</a> <sub>7</sub></td><td><a href="#-generative-media">🎬 Generative Media</a> <sub>11</sub></td></tr>
+  <tr><td><a href="#-markets--finance">💹 Markets &amp; Finance</a> <sub>7</sub></td><td><a href="#-local--real-world">🗺️ Local &amp; Real-world</a> <sub>6</sub></td><td><a href="#-agent-skills-mcp--plugins">🧩 Agent Skills, MCP &amp; Plugins</a> <sub>44</sub></td></tr>
+  <tr><td><a href="#-framework-integrations">🔌 Framework Integrations</a> <sub>16</sub></td><td><a href="#-starters--templates">🧰 Starters &amp; Templates</a> <sub>2</sub></td><td><a href="#-tutorials--write-ups">🎓 Tutorials &amp; Write-ups</a> <sub>1</sub></td></tr>
 </table>
 
 </div>
@@ -73,6 +73,7 @@ leaderboard, are at [monid.ai/built-with](https://monid.ai/built-with); that pag
 - [GTM Skills](https://github.com/eliasstravik/gtm-skills) - Agent skills that keep ICPs and personas in a git workspace and enrich people and companies through Monid under per-run spend caps. `skill` `TypeScript`
 - [Inroad](https://github.com/aiden-guan/inroad) - Finds high intent accounts, researches buying signals with sources, and drafts founder reviewed outreach. `TypeScript`
 - [Level AI](https://github.com/NoelSason/YCHackathon) - Runs agents that research puzzle game reviews, find studio leads, send outreach, and deliver paid playtest reports. `TypeScript`
+- [RFP Intelligence Platform](https://github.com/AI-zo-agency/rfp-generator) - Runs an RFP pipeline that syncs opportunities, enriches companies, scores bid decisions, and drafts proposals with evidence. `Python` `TypeScript`
 - [Vectis Agent](https://vectis-agent.vercel.app) - Sponsorship research tools that retrieve evidence through the reader's own Monid account. ([Source Code](https://github.com/HakimOuah/vectis-agent)) `hosted` `TypeScript`
 - [Verified Lead Brief](https://github.com/sangtrx/hackathon-monid-prospect-brief) - Replaces one Apollo prospect-research workflow with a costed brief per lead. `TypeScript` `We Kill 2026`
 - [Zero Human Company](https://github.com/Jacky040124/zero-human-company) - Agent-run export sales company that finds buyers through Monid, ranks contacts, negotiates under policy gates and closes with a Stripe payment. `TypeScript` `Zero Human Company Hackathon 2026`
@@ -101,6 +102,7 @@ leaderboard, are at [monid.ai/built-with](https://monid.ai/built-with); that pag
 - [Food Shopping OS](https://food-shopping-os.vercel.app) - Grocery shopping workflow split out of a larger monorepo. ([Source Code](https://github.com/henrygoldsmith07-wq/food-shopping-os)) `hosted` `TypeScript`
 - [Proviso](https://proviso.site) - AI shopping agent that compares live store prices through Monid and buys from your own wallet under ENS policies with World ID approval. ([Source Code](https://github.com/itublockchain/proviso)) `hosted` `TypeScript` `ETHGlobal Tokyo 2026`
 - [Ratina](https://github.com/Flow-with-blessing/Ratina) - Finds the failure patterns hiding in Amazon product reviews, priced per investigation. `TypeScript` `$0.018/investigation`
+- [Review Pulse](https://github.com/Parcha-ai/agentrun-templates) - Installs an AgentRun template that gathers software review data from G2, Capterra and Trustpilot. `skill`
 
 <sup>[back to top](#readme)</sup>
 
@@ -143,6 +145,7 @@ leaderboard, are at [monid.ai/built-with](https://monid.ai/built-with); that pag
 - [Devnet Faucet](https://devnetfaucet-omega.vercel.app) - Runs a Solana devnet faucet with GitHub ecosystem checks and X follow or post verification. ([Source Code](https://github.com/ferric-sol/devnetfaucet)) `hosted` `TypeScript`
 - [Free Financial Datasets](https://www.financialdatasets.rip/) - Drop-in Financial Datasets API replacement with the same routes, MCP tools and response schemas. ([Source Code](https://github.com/BeLazy167/freefinancialdataset)) `hosted` `Go`
 - [Investin News Service](https://github.com/1nsar/investin-com-news-service) - News backend and research archive covering global headlines and prediction markets. `TypeScript`
+- [Kill Cord](https://github.com/coreyhaines31/killcord) - Shows Monid wallet balance alongside other API spend and cap checks in a macOS menu bar app.
 - [Ligis](https://ligis.vercel.app) - Identity and credential layer for agents on Pharos, with a risk check before a payment clears. ([Source Code](https://github.com/sneldao/ligis)) `hosted` `TypeScript`
 - [Monid x402 Spend Gate](https://github.com/twzrd-sol/monid-x402) - Pre-signed spend gate for the x402 run host on Base and Monad. `TypeScript`
 - [Polymarket Bot](https://github.com/MrFadiAi/Polymarket-bot) - Four-strategy Polymarket trading bot whose smart-money filter pulls per-wallet win rate and profit factor through Monid. `TypeScript`
@@ -169,8 +172,11 @@ leaderboard, are at [monid.ai/built-with](https://monid.ai/built-with); that pag
 - [Agent Toolkit](https://github.com/ulises-jeremias/agent-toolkit) - Packages coding assistant skills and plugins, including a Scroll World workflow that uploads frames to Monid storage and uses Minimax video. `skill` `TypeScript` `Python`
 - [Agentit](https://github.com/marcmarti9/agentit) - Adds a JIT skill system for coding agents with a pipeline that stores generated artifacts through Monid SFS. `skill` `Python`
 - [AgentStack](https://agentstack-web-flame.vercel.app) - Deploys one scheduled agent per SaaS job a customer pays for, each on its own URL. ([Source Code](https://github.com/tharolankit19-create/agentstack)) `hosted` `TypeScript` `We Kill 2026`
+- [Answer with Books](https://answerwithbooks.com) - Answers reader questions with book grounded context and can personalize results from an imported LinkedIn profile. ([Source Code](https://github.com/terrylinhaochen/answerwithbooks)) `hosted` `skill` `TypeScript`
 - [Boutique Skills](https://github.com/leecyno1/boutique-skills) - Curates installable agent skills, including a scroll-world pipeline that stores and serves images through Monid SFS. `skill` `Python`
+- [CAM_Codx](https://github.com/deesatzed/CAM_Codx) - Provides Codex skill templates that gate Monid catalog discovery, inspection, and authorized provider runs. `skill` `Python`
 - [cc_tool](https://github.com/deepception/cc_tool) - Installs Claude Code hooks, project skills and a local dashboard, including a scroll world skill that uses Monid SFS for image storage. `skill` `Python`
+- [Chief of Staff](https://github.com/moonlight-lupin/chief-of-staff-agent) - Runs a private AI chief of staff plugin with briefings, approvals, prospecting, SEO research, and budgeted Monid data calls. `skill` `Python`
 - [Chusky](https://github.com/zester4/chusky) - Runs a self hosted agent service that can inspect and execute Monid endpoints with budgets and owner approvals. `skill` `TypeScript`
 - [Claude Skills](https://github.com/Qadri-uk/claude-skills) - Installs Claude motion skills that use Monid storage and video calls for chained scroll world clips. `skill`
 - [Claude Skills](https://github.com/sgomez-dev/claude-skills) - Provides Claude Code skills, including a Scroll World workflow that uses Monid storage and Minimax video runs. `skill` `TypeScript`
@@ -196,12 +202,14 @@ leaderboard, are at [monid.ai/built-with](https://monid.ai/built-with); that pag
 - [Nodecode Monid](https://github.com/nodecode-ai/cells) - Adds Monid catalog discovery and paid endpoint runs as tools inside Nodecode. `skill`
 - [OPAL AI Agent Skills](https://github.com/OpenLinkSoftware/ai-agent-skills) - Provides a Skills.md Monid skill that installs and sets up the Monid CLI for agent environments. `skill`
 - [Oto](https://github.com/otomata-tech/oto-backend) - Exposes Monid and other data connectors as authenticated MCP tools for Claude with a credential vault and REST backend. `skill` `Python`
+- [Overlay](https://overlay.works/) - Adds Monid endpoint discovery and execution tools to a shared AI workspace for teams and agents. ([Source Code](https://github.com/LayerNorm/overlay)) `hosted` `TypeScript`
 - [pi-web-search](https://github.com/TianZuo555/pi-extensions/tree/main/packages/pi-web-search) - Web search and fetch extension for the pi coding agent with Monid as one of seven fallback providers and a wallet balance readout. ([Source Code](https://github.com/TianZuo555/pi-extensions)) `skill` `TypeScript` `$0/call`
 - [ScopeBlind Skills](https://github.com/ScopeBlind/skills) - Installable agent skills that keep Monid spend inside an explicit budget. `skill` `TypeScript`
 - [Skillz](https://github.com/tanveerriaz/Skillz) - Provides reusable agent skills, including a Scroll World skill with Monid CLI video run guidance. `skill` `Python`
 - [Skillz](https://github.com/aktonay/skillz) - Installs cross agent coding skills including a Scroll World workflow that uploads frames and tracks Monid video runs. `skill`
 - [Tool Audit](https://twzrd-sol.github.io/tool-audit/) - Gathers vendor evidence through live tool discovery before an agent is allowed to spend. ([Source Code](https://github.com/twzrd-sol/tool-audit)) `hosted` `TypeScript`
 - [warm-apply](https://github.com/goodnight000/warm-apply) - Finds fitting jobs, identifies referral contacts, drafts notes, tailors resumes, and pre fills application forms for review. `skill` `Python` `$0.90 first run; about $1/day for five prepared jobs`
+- [WAS Node Suite](https://github.com/WASasquatch/was-node-suite-comfyui) - Adds ComfyUI nodes for image, video, 3D and LLM workflows, including a Monid web search tool for agents. `skill` `Python`
 - [Web Search Plus MCP](https://websearchplus.xyz) - Fans one query across fifteen search and fetch sources, Monid among them. ([Source Code](https://github.com/robbyczgw-cla/web-search-plus-mcp)) `hosted` `Python`
 - [Web Search Plus Plugin](https://github.com/robbyczgw-cla/web-search-plus-plugin) - OpenClaw plugin that routes web search across thirteen providers, including Octen source search through Monid with freshness and domain filters. `skill` `TypeScript`
 - [Zyvo AI](https://github.com/zyvo9/ZYVO-AI) - Runs a Termux coding agent with built in skills, including a scroll video pipeline that stores assets through Monid. `skill` `TypeScript`
@@ -223,6 +231,7 @@ leaderboard, are at [monid.ai/built-with](https://monid.ai/built-with); that pag
 - [monid-client](https://github.com/FeiyouG/monid-client) - Community-written CLI and SDKs for the Monid API, the earliest outside client we found. `TypeScript`
 - [opencompany](https://opencompany.cloud) - AI workspace with chat, durable workflows and integrations whose managed social, lead and SEO capabilities run and are priced through Monid. ([Source Code](https://github.com/useopencompany/opencompany)) `hosted` `TypeScript`
 - [Oto Connectors](https://github.com/otomata-tech/connectors) - Python connector library for the Oto agent stack that ships a typed Monid client covering discover, inspect, run and run polling. `Python`
+- [oto-core](https://github.com/oto-now/connectors) - Provides an Oto connector client for calling Monid from Python agents. `Python` `TypeScript`
 - [pi-tiny-search](https://github.com/DevMortimer/pi-tiny-search) - Instant web search and page fetch for Pi agents, with no browser and no model summarisation. `skill` `TypeScript`
 - [Quay](https://github.com/Das-rebel/quay) - Runs a self-hosted agent software factory that can set up Monid CLI inside customizable pipelines. `TypeScript`
 - [regimes-probe](https://github.com/yoheinakajima/regimes-probe) - Web-search agent harness that learns its tool-routing policy with a contextual bandit, with Monid discover, inspect and run as optional arms. `Python`

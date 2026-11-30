@@ -2021,3 +2021,147 @@
   created: 2026-07-05
   added: 2026-11-23
   verified: false
+
+- id: was-node-suite
+  name: WAS Node Suite
+  url: https://github.com/WASasquatch/was-node-suite-comfyui
+  repo: WASasquatch/was-node-suite-comfyui
+  author: "@WASasquatch"
+  category: skills-mcp-plugins
+  kind: [oss, skill]
+  lang: [py]
+  cost: ""
+  monid: [search]
+  evidence: api-url
+  description: "Adds ComfyUI nodes for image, video, 3D and LLM workflows, including a Monid web search tool for agents."
+  created: 2023-03-24
+  added: 2026-11-30
+  verified: false
+
+- id: overlay
+  name: Overlay
+  url: https://overlay.works/
+  repo: LayerNorm/overlay
+  author: "@LayerNorm"
+  category: skills-mcp-plugins
+  kind: [hosted, oss]
+  lang: [ts]
+  cost: ""
+  monid: [discover/endpoints, runs, search_apis, inspect_api, run_api, save_api_file]
+  evidence: api-url
+  description: "Adds Monid endpoint discovery and execution tools to a shared AI workspace for teams and agents."
+  created: 2026-01-13
+  added: 2026-11-30
+  verified: false
+
+- id: answer-with-books
+  name: Answer with Books
+  url: https://answerwithbooks.com
+  repo: terrylinhaochen/answerwithbooks
+  author: "@terrylinhaochen"
+  category: skills-mcp-plugins
+  kind: [hosted, oss, skill]
+  lang: [ts]
+  cost: ""
+  monid: [enrichment, social]
+  evidence: api-url
+  description: "Answers reader questions with book grounded context and can personalize results from an imported LinkedIn profile."
+  created: 2026-06-12
+  added: 2026-11-30
+  verified: false
+
+- id: chief-of-staff
+  name: Chief of Staff
+  url: https://github.com/moonlight-lupin/chief-of-staff-agent
+  repo: moonlight-lupin/chief-of-staff-agent
+  author: "@moonlight-lupin"
+  category: skills-mcp-plugins
+  kind: [oss, skill]
+  lang: [py]
+  cost: ""
+  monid: [dataforseo, firecrawl, companysearch, contactsearch]
+  evidence: cli-command
+  description: "Runs a private AI chief of staff plugin with briefings, approvals, prospecting, SEO research, and budgeted Monid data calls."
+  created: 2026-07-09
+  added: 2026-11-30
+  verified: false
+
+- id: kill-cord
+  name: Kill Cord
+  url: https://github.com/coreyhaines31/killcord
+  repo: coreyhaines31/killcord
+  author: "@coreyhaines31"
+  category: markets-finance
+  kind: [oss]
+  lang: [other]
+  cost: ""
+  monid: [walletbalance]
+  evidence: api-url
+  description: "Shows Monid wallet balance alongside other API spend and cap checks in a macOS menu bar app."
+  created: 2026-11-16
+  added: 2026-11-30
+  verified: false
+
+- id: cam-codx
+  name: CAM_Codx
+  url: https://github.com/deesatzed/CAM_Codx
+  repo: deesatzed/CAM_Codx
+  author: "@deesatzed"
+  category: skills-mcp-plugins
+  kind: [oss, skill]
+  lang: [py, other]
+  cost: ""
+  monid: [catalogdiscovery, inspect, run, runs]
+  evidence: cli-command
+  description: "Provides Codex skill templates that gate Monid catalog discovery, inspection, and authorized provider runs."
+  created: 2026-05-18
+  added: 2026-11-30
+  verified: false
+
+- id: review-pulse
+  name: Review Pulse
+  url: https://github.com/Parcha-ai/agentrun-templates
+  repo: Parcha-ai/agentrun-templates
+  author: "@Parcha-ai"
+  category: commerce-pricing
+  kind: [oss, skill]
+  lang: [other]
+  cost: ""
+  monid: [g2/search_software, g2/get_product_reviews, capterra/search_software, capterra/get_product_reviews, trustpilot/search_companies, trustpilot/get_company_reviews]
+  evidence: api-key
+  description: "Installs an AgentRun template that gathers software review data from G2, Capterra and Trustpilot."
+  created: 2026-11-15
+  added: 2026-11-30
+  verified: false
+
+- id: rfp-intelligence-platform
+  name: RFP Intelligence Platform
+  url: https://github.com/AI-zo-agency/rfp-generator
+  repo: AI-zo-agency/rfp-generator
+  author: "@AI-zo-agency"
+  category: sales-leadgen
+  kind: [oss]
+  lang: [py, ts]
+  cost: ""
+  monid: [pdl, companyenrichment]
+  evidence: api-url
+  description: "Runs an RFP pipeline that syncs opportunities, enriches companies, scores bid decisions, and drafts proposals with evidence."
+  created: 2026-06-26
+  added: 2026-11-30
+  verified: false
+
+- id: oto-core
+  name: oto-core
+  url: https://github.com/oto-now/connectors
+  repo: oto-now/connectors
+  author: "@oto-now"
+  category: framework-integrations
+  kind: [oss]
+  lang: [py, ts]
+  cost: ""
+  monid: [api]
+  evidence: api-url
+  description: "Provides an Oto connector client for calling Monid from Python agents."
+  created: 2026-06-11
+  added: 2026-11-30
+  verified: false

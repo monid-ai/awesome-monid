@@ -2165,3 +2165,163 @@
   created: 2026-06-11
   added: 2026-11-30
   verified: false
+
+- id: taskuary
+  name: Taskuary
+  url: https://taskuary.com
+  repo: ldbumble/taskuary
+  author: "@ldbumble"
+  category: research-intel
+  kind: [hosted, oss]
+  lang: [py]
+  cost: ""
+  monid: [scrape]
+  evidence: api-url
+  description: "Turns inboxes, chats, tickets and reports into agent-worked tasks with human approval."
+  created: 2026-08-17
+  added: 2026-12-07
+  verified: false
+
+- id: monid-for-paseo
+  name: Monid for Paseo
+  url: https://github.com/Aniket-508/monid-paseo-plugin
+  repo: Aniket-508/monid-paseo-plugin
+  author: "@Aniket-508"
+  category: skills-mcp-plugins
+  kind: [oss, skill]
+  lang: [ts]
+  cost: ""
+  monid: [catalogsearch, quotes, toolruns, receipts]
+  evidence: cli-package
+  description: "Adds Monid catalog search, quotes, approval, and paid tool runs to Paseo workflows."
+  created: 2026-12-05
+  added: 2026-12-07
+  verified: false
+
+- id: start
+  name: Start
+  url: https://github.com/Elmdin/start
+  repo: Elmdin/start
+  author: "@Elmdin"
+  category: research-intel
+  kind: [oss]
+  lang: [py]
+  cost: ""
+  monid: [search, livewebsearch]
+  evidence: cli-package
+  description: "Turns a startup idea into a sourced launch packet with roadmap, compliance tasks, hiring needs, funding targets, and CEO decisions."
+  created: 2026-10-07
+  added: 2026-12-07
+  verified: false
+
+- id: omnivla
+  name: OmniVLA
+  url: https://github.com/abdullah-153/OmniVLA
+  repo: abdullah-153/OmniVLA
+  author: "@abdullah-153"
+  category: skills-mcp-plugins
+  kind: [oss]
+  lang: [py]
+  cost: ""
+  monid: [search]
+  evidence: api-url
+  description: "Runs a local Windows desktop agent with browser search through Monid and visual action execution."
+  created: 2026-07-17
+  added: 2026-12-07
+  verified: false
+
+- id: openmath
+  name: OpenMath
+  url: https://github.com/Elmdin/OpenMath
+  repo: Elmdin/OpenMath
+  author: "@Elmdin"
+  category: research-intel
+  kind: [oss]
+  lang: [py]
+  cost: ""
+  monid: [run, search, prior-worksearch]
+  evidence: api-url
+  description: "Turns an AI-generated math paper into an audited briefing with prior work and an interactive picture."
+  created: 2026-10-07
+  added: 2026-12-07
+  verified: false
+
+- id: monid-for-orca
+  name: Monid for Orca
+  url: https://github.com/Aniket-508/monid-orca-plugin
+  repo: Aniket-508/monid-orca-plugin
+  author: "@Aniket-508"
+  category: skills-mcp-plugins
+  kind: [oss, skill]
+  lang: [ts]
+  cost: ""
+  monid: [apimonidai, mcpmonidai, monidcli, quotes, plan, catalogsearch]
+  evidence: api-url
+  description: "Adds Monid tool discovery, quotes, spend guards, and MCP access to Orca agents."
+  created: 2026-12-05
+  added: 2026-12-07
+  verified: false
+
+- id: zenrows-integrations
+  name: Zenrows Integrations
+  url: https://github.com/ZenRows/zenrows-integrations
+  repo: ZenRows/zenrows-integrations
+  author: "@ZenRows"
+  category: skills-mcp-plugins
+  kind: [oss, skill]
+  lang: [other]
+  cost: ""
+  monid: [scrape, structuredextraction, batch, crawl, browserautomation]
+  evidence: cli-command
+  description: "Adds a Zenrows plugin for Monid so agents can scrape pages, extract data, crawl sites, and run browser automation."
+  created: 2026-10-29
+  added: 2026-12-07
+  verified: false
+
+- id: hirehawk-signal-scripts
+  name: HireHawk signal scripts
+  url: https://github.com/chaitanyagatreddi/hirehawk-signal-scripts
+  repo: chaitanyagatreddi/hirehawk-signal-scripts
+  author: "@chaitanyagatreddi"
+  category: sales-leadgen
+  kind: [oss]
+  lang: [other, py]
+  cost: ""
+  monid: [litescrape/google/maps, litescrape/google/reviews, litescrape/google/jobs, dataforseo/trustpilot/reviews, outbounddev/people/enrich/email, outbounddev/emails/verify]
+  evidence: cli-command
+  description: "Finds hiring, review and contact signals for Texas personal injury firms using Maps, Jobs, Trustpilot, Apollo and email checks."
+  created: 2026-12-03
+  added: 2026-12-07
+  verified: false
+
+- id: the-power-genie
+  name: The Power Genie
+  url: https://thepowergenie-react.vercel.app
+  repo: rulloa1/thepowergenie-react
+  author: "@rulloa1"
+  category: generative-media
+  kind: [hosted, oss]
+  lang: [ts]
+  cost: ""
+  monid: [bytedance/v1/video/seedance-20-fast, sfs/put, sfs/cat]
+  evidence: cli-package
+  description: "Generates video scenes for a React solar sales app using Seedance and temporary file storage."
+  created: 2026-10-20
+  added: 2026-12-07
+  verified: false
+
+- id: openseo-skills
+  name: OpenSEO Skills
+  url: https://github.com/lokesh1729/openseo-skills
+  repo: lokesh1729/openseo-skills
+  author: "@lokesh1729"
+  category: skills-mcp-plugins
+  kind: [oss, skill]
+  lang: []
+  cost: ""
+  monid: [discover, inspect, run, keywordresearch, serp, localseo]
+  evidence: cli-package
+  description: "Provides installable SEO agent skills that route keyword, audit, local and link research lookups through Monid."
+  created: 2026-12-03
+  added: 2026-12-07
+  verified: false

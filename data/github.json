@@ -119,8 +119,8 @@
   "suparahul/ugckit": {
     "stars": 1,
     "forks": 1,
-    "commits30d": 0,
-    "pushed": "2026-10-22",
+    "commits30d": 6,
+    "pushed": "2026-12-07",
     "lang": "TypeScript",
     "avatar": "https://avatars.githubusercontent.com/u/213215179?v=4",
     "checked": "2026-12-07",
@@ -315,7 +315,7 @@
   "henrygoldsmith07-wq/food-shopping-os": {
     "stars": 0,
     "forks": 0,
-    "commits30d": 32,
+    "commits30d": 31,
     "pushed": "2026-11-17",
     "lang": "JavaScript",
     "avatar": "https://avatars.githubusercontent.com/u/297416545?v=4",
@@ -495,7 +495,7 @@
     }
   },
   "MrFadiAi/Polymarket-bot": {
-    "stars": 941,
+    "stars": 942,
     "forks": 574,
     "commits30d": 0,
     "pushed": "2026-09-13",
@@ -753,7 +753,7 @@
   "Blankeos/crabcode": {
     "stars": 68,
     "forks": 16,
-    "commits30d": 5,
+    "commits30d": 3,
     "pushed": "2026-11-11",
     "lang": "Rust",
     "avatar": "https://avatars.githubusercontent.com/u/38070918?v=4",
@@ -766,7 +766,7 @@
   "TianZuo555/pi-extensions": {
     "stars": 21,
     "forks": 9,
-    "commits30d": 17,
+    "commits30d": 15,
     "pushed": "2026-12-07",
     "lang": "TypeScript",
     "avatar": "https://avatars.githubusercontent.com/u/31202736?v=4",
@@ -780,7 +780,7 @@
     "stars": 0,
     "forks": 2,
     "commits30d": 100,
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-07",
     "lang": "Python",
     "avatar": "https://avatars.githubusercontent.com/u/342387914?v=4",
     "checked": "2026-12-07",
@@ -906,7 +906,7 @@
     "stars": 28,
     "forks": 5,
     "commits30d": 100,
-    "pushed": "2026-12-03",
+    "pushed": "2026-12-07",
     "lang": "V",
     "avatar": "https://avatars.githubusercontent.com/u/17727170?v=4",
     "checked": "2026-12-07"
@@ -924,13 +924,13 @@
     "stars": 0,
     "forks": 0,
     "commits30d": 100,
-    "pushed": "2026-12-06",
+    "pushed": "2026-12-07",
     "lang": "TypeScript",
     "avatar": "https://avatars.githubusercontent.com/u/115970516?v=4",
     "checked": "2026-12-07"
   },
   "Parcha-ai/agentrun": {
-    "stars": 1373,
+    "stars": 1377,
     "forks": 116,
     "commits30d": 100,
     "pushed": "2026-12-07",
@@ -959,7 +959,7 @@
   "deepception/cc_tool": {
     "stars": 4,
     "forks": 1,
-    "commits30d": 2,
+    "commits30d": 1,
     "pushed": "2026-11-12",
     "lang": "Python",
     "avatar": "https://avatars.githubusercontent.com/u/44085743?v=4",
@@ -969,7 +969,7 @@
     "stars": 25,
     "forks": 1,
     "commits30d": 100,
-    "pushed": "2026-12-03",
+    "pushed": "2026-12-07",
     "lang": "TypeScript",
     "avatar": "https://avatars.githubusercontent.com/u/42969529?v=4",
     "checked": "2026-12-07"
@@ -977,7 +977,7 @@
   "zyvo9/ZYVO-AI": {
     "stars": 10,
     "forks": 0,
-    "commits30d": 22,
+    "commits30d": 16,
     "pushed": "2026-11-15",
     "lang": "TypeScript",
     "avatar": "https://avatars.githubusercontent.com/u/266695173?v=4",
@@ -1004,8 +1004,8 @@
   "OpenLinkSoftware/ai-agent-skills": {
     "stars": 43,
     "forks": 10,
-    "commits30d": 38,
-    "pushed": "2026-12-05",
+    "commits30d": 50,
+    "pushed": "2026-12-07",
     "lang": "HTML",
     "avatar": "https://avatars.githubusercontent.com/u/30477123?v=4",
     "checked": "2026-12-07"
@@ -1013,7 +1013,7 @@
   "wl2bd/thothly": {
     "stars": 0,
     "forks": 0,
-    "commits30d": 100,
+    "commits30d": 61,
     "pushed": "2026-11-16",
     "lang": "Python",
     "avatar": "https://avatars.githubusercontent.com/u/101750903?v=4",
@@ -1023,7 +1023,7 @@
     "stars": 1,
     "forks": 3,
     "commits30d": 100,
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-07",
     "lang": "Python",
     "avatar": "https://avatars.githubusercontent.com/u/280029837?v=4",
     "checked": "2026-12-07"
@@ -1066,10 +1066,10 @@
     "checked": "2026-12-07"
   },
   "hypit-ai/hypit": {
-    "stars": 32630,
-    "forks": 3869,
+    "stars": 32702,
+    "forks": 3876,
     "commits30d": 18,
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-07",
     "lang": "TypeScript",
     "avatar": "https://avatars.githubusercontent.com/u/274059971?v=4",
     "checked": "2026-12-07"
@@ -1105,7 +1105,7 @@
     "stars": 0,
     "forks": 0,
     "commits30d": 0,
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-07",
     "lang": "Python",
     "avatar": "https://avatars.githubusercontent.com/u/45664738?v=4",
     "checked": "2026-12-07"
@@ -1156,7 +1156,7 @@
     "checked": "2026-12-07"
   },
   "oso95/scroll-world": {
-    "stars": 11658,
+    "stars": 11665,
     "forks": 1241,
     "commits30d": 0,
     "pushed": "2026-07-29",
@@ -1192,7 +1192,7 @@
     "checked": "2026-12-07"
   },
   "goodnight000/warm-apply": {
-    "stars": 42,
+    "stars": 43,
     "forks": 13,
     "commits30d": 0,
     "pushed": "2026-10-23",
@@ -1210,7 +1210,7 @@
     "checked": "2026-12-07"
   },
   "jcrabapple/hermes-skills": {
-    "stars": 12,
+    "stars": 13,
     "forks": 2,
     "commits30d": 0,
     "pushed": "2026-11-03",
@@ -1221,7 +1221,7 @@
   "nyoungo/EdgeBlog": {
     "stars": 26,
     "forks": 13,
-    "commits30d": 75,
+    "commits30d": 72,
     "pushed": "2026-12-02",
     "lang": "TypeScript",
     "avatar": "https://avatars.githubusercontent.com/u/59338247?v=4",
@@ -1266,7 +1266,7 @@
   "varun875/nomad": {
     "stars": 6,
     "forks": 0,
-    "commits30d": 20,
+    "commits30d": 23,
     "pushed": "2026-12-07",
     "lang": "Dart",
     "avatar": "https://avatars.githubusercontent.com/u/53148267?v=4",
@@ -1275,8 +1275,8 @@
   "viztor/dsh-tinyfish": {
     "stars": 1,
     "forks": 0,
-    "commits30d": 7,
-    "pushed": "2026-11-30",
+    "commits30d": 12,
+    "pushed": "2026-12-07",
     "lang": "TypeScript",
     "avatar": "https://avatars.githubusercontent.com/u/3511050?v=4",
     "checked": "2026-12-07"
@@ -1354,7 +1354,7 @@
     "checked": "2026-12-07"
   },
   "WASasquatch/was-node-suite-comfyui": {
-    "stars": 1910,
+    "stars": 1912,
     "forks": 310,
     "commits30d": 64,
     "pushed": "2026-12-06",
@@ -1374,7 +1374,7 @@
   "terrylinhaochen/answerwithbooks": {
     "stars": 2,
     "forks": 0,
-    "commits30d": 49,
+    "commits30d": 29,
     "pushed": "2026-11-29",
     "lang": "JavaScript",
     "avatar": "https://avatars.githubusercontent.com/u/79387468?v=4",
@@ -1429,7 +1429,7 @@
     "stars": 0,
     "forks": 2,
     "commits30d": 100,
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-07",
     "lang": "Python",
     "avatar": "https://avatars.githubusercontent.com/u/342387914?v=4",
     "checked": "2026-12-07"
@@ -1446,7 +1446,7 @@
   "Aniket-508/monid-paseo-plugin": {
     "stars": 0,
     "forks": 0,
-    "commits30d": 10,
+    "commits30d": 12,
     "pushed": "2026-12-07",
     "lang": "TypeScript",
     "avatar": "https://avatars.githubusercontent.com/u/71957423?v=4",
@@ -1482,8 +1482,8 @@
   "Aniket-508/monid-orca-plugin": {
     "stars": 0,
     "forks": 0,
-    "commits30d": 2,
-    "pushed": "2026-12-05",
+    "commits30d": 7,
+    "pushed": "2026-12-07",
     "lang": "TypeScript",
     "avatar": "https://avatars.githubusercontent.com/u/71957423?v=4",
     "checked": "2026-12-07"
@@ -1500,8 +1500,8 @@
   "chaitanyagatreddi/hirehawk-signal-scripts": {
     "stars": 0,
     "forks": 0,
-    "commits30d": 3,
-    "pushed": "2026-12-04",
+    "commits30d": 4,
+    "pushed": "2026-12-07",
     "lang": "Shell",
     "avatar": "https://avatars.githubusercontent.com/u/212666001?v=4",
     "checked": "2026-12-07"
@@ -1509,8 +1509,8 @@
   "rulloa1/thepowergenie-react": {
     "stars": 0,
     "forks": 0,
-    "commits30d": 99,
-    "pushed": "2026-12-03",
+    "commits30d": 100,
+    "pushed": "2026-12-07",
     "lang": "TypeScript",
     "avatar": "https://avatars.githubusercontent.com/u/179426482?v=4",
     "checked": "2026-12-07"

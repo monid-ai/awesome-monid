@@ -2325,3 +2325,18 @@
   created: 2026-12-03
   added: 2026-12-07
   verified: false
+
+- id: blitzreels
+  name: BlitzReels
+  url: https://blitzreels.com
+  repo: ""
+  author: BlitzReels
+  category: social-creator
+  kind: [hosted]
+  lang: [ts]
+  cost: ""
+  monid: [tiktok, instagram]
+  evidence: author-stated
+  description: "AI short-form video editor whose trend research pulls TikTok and Instagram posts, profiles and transcripts through Monid."
+  created: 2025-06-04
+  added: 2026-12-08

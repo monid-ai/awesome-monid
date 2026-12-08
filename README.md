@@ -25,7 +25,7 @@ leaderboard, are at [monid.ai/built-with](https://monid.ai/built-with); that pag
 
 <div align="center">
 
-![projects](https://img.shields.io/badge/projects-142-0016D7?style=flat-square) ![categories](https://img.shields.io/badge/categories-12-0016D7?style=flat-square) ![with a real price tag](https://img.shields.io/badge/with%20a%20real%20price%20tag-15-0016D7?style=flat-square) [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
+![projects](https://img.shields.io/badge/projects-143-0016D7?style=flat-square) ![categories](https://img.shields.io/badge/categories-12-0016D7?style=flat-square) ![with a real price tag](https://img.shields.io/badge/with%20a%20real%20price%20tag-15-0016D7?style=flat-square) [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
 </div>
 
@@ -33,7 +33,7 @@ leaderboard, are at [monid.ai/built-with](https://monid.ai/built-with); that pag
 
 <table>
   <tr><td><a href="#-research--intel">🔎 Research &amp; Intel</a> <sub>21</sub></td><td><a href="#-sales--lead-gen">🎯 Sales &amp; Lead Gen</a> <sub>9</sub></td><td><a href="#-marketing-seo--geo">📈 Marketing, SEO &amp; GEO</a> <sub>6</sub></td></tr>
-  <tr><td><a href="#-commerce--pricing">🛒 Commerce &amp; Pricing</a> <sub>6</sub></td><td><a href="#-social--creator">📱 Social &amp; Creator</a> <sub>7</sub></td><td><a href="#-generative-media">🎬 Generative Media</a> <sub>12</sub></td></tr>
+  <tr><td><a href="#-commerce--pricing">🛒 Commerce &amp; Pricing</a> <sub>6</sub></td><td><a href="#-social--creator">📱 Social &amp; Creator</a> <sub>8</sub></td><td><a href="#-generative-media">🎬 Generative Media</a> <sub>12</sub></td></tr>
   <tr><td><a href="#-markets--finance">💹 Markets &amp; Finance</a> <sub>7</sub></td><td><a href="#-local--real-world">🗺️ Local &amp; Real-world</a> <sub>6</sub></td><td><a href="#-agent-skills-mcp--plugins">🧩 Agent Skills, MCP &amp; Plugins</a> <sub>49</sub></td></tr>
   <tr><td><a href="#-framework-integrations">🔌 Framework Integrations</a> <sub>16</sub></td><td><a href="#-starters--templates">🧰 Starters &amp; Templates</a> <sub>2</sub></td><td><a href="#-tutorials--write-ups">🎓 Tutorials &amp; Write-ups</a> <sub>1</sub></td></tr>
 </table>
@@ -114,6 +114,7 @@ leaderboard, are at [monid.ai/built-with](https://monid.ai/built-with); that pag
 
 <sub>Topic discovery, outlier analysis, account and campaign operations.</sub>
 
+- [BlitzReels](https://blitzreels.com) - AI short-form video editor whose trend research pulls TikTok and Instagram posts, profiles and transcripts through Monid. `hosted` `TypeScript`
 - [jev-vtuber-ime-core](https://jev-vtuber-ime-demo.hisuikoh.workers.dev) - Resolves a VTuber name between its reading and written form from web search evidence via Monid and Jev, with no dictionary data. ([Source Code](https://github.com/HisuiKoh/jev-vtuber-ime-core)) `hosted` `TypeScript` `$0/call`
 - [LinkedIn Watchlist](https://linkedin-comp-tracker-kappa.vercel.app) - Compares follower growth and posting consistency across a fixed watchlist every week. ([Source Code](https://github.com/heyarjunsh1607/Linkedin-Comp-Tracker)) `hosted` `TypeScript` `$0.23/run`
 - [Monid Scraper](https://github.com/monesh-pixelup/monid-scrapper-tool) - Turns a plain-English request into an X or Reddit scrape from a small Next.js app. `TypeScript`

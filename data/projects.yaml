@@ -2325,3 +2325,18 @@
   created: 2026-12-03
   added: 2026-12-07
   verified: false
+
+- id: 1clickreport
+  name: 1ClickReport
+  url: https://www.1clickreport.com
+  repo: ""
+  author: "@Analytics4everyone-afk"
+  category: marketing-seo-geo
+  kind: [hosted]
+  lang: []
+  cost: ""
+  monid: [run, social, rank-data]
+  evidence: author-stated
+  description: "Shows what a brand's competitors run on Meta and which searches they rank for, next to your own ad and traffic data."
+  created: 2025-10-11
+  added: 2026-12-18

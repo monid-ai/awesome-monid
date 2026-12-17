@@ -25,14 +25,14 @@ leaderboard, are at [monid.ai/built-with](https://monid.ai/built-with); that pag
 
 <div align="center">
 
-![projects](https://img.shields.io/badge/projects-142-0016D7?style=flat-square) ![categories](https://img.shields.io/badge/categories-12-0016D7?style=flat-square) ![with a real price tag](https://img.shields.io/badge/with%20a%20real%20price%20tag-15-0016D7?style=flat-square) [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
+![projects](https://img.shields.io/badge/projects-143-0016D7?style=flat-square) ![categories](https://img.shields.io/badge/categories-12-0016D7?style=flat-square) ![with a real price tag](https://img.shields.io/badge/with%20a%20real%20price%20tag-15-0016D7?style=flat-square) [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
 </div>
 
 <div align="center">
 
 <table>
-  <tr><td><a href="#-research--intel">🔎 Research &amp; Intel</a> <sub>21</sub></td><td><a href="#-sales--lead-gen">🎯 Sales &amp; Lead Gen</a> <sub>9</sub></td><td><a href="#-marketing-seo--geo">📈 Marketing, SEO &amp; GEO</a> <sub>6</sub></td></tr>
+  <tr><td><a href="#-research--intel">🔎 Research &amp; Intel</a> <sub>21</sub></td><td><a href="#-sales--lead-gen">🎯 Sales &amp; Lead Gen</a> <sub>9</sub></td><td><a href="#-marketing-seo--geo">📈 Marketing, SEO &amp; GEO</a> <sub>7</sub></td></tr>
   <tr><td><a href="#-commerce--pricing">🛒 Commerce &amp; Pricing</a> <sub>6</sub></td><td><a href="#-social--creator">📱 Social &amp; Creator</a> <sub>7</sub></td><td><a href="#-generative-media">🎬 Generative Media</a> <sub>12</sub></td></tr>
   <tr><td><a href="#-markets--finance">💹 Markets &amp; Finance</a> <sub>7</sub></td><td><a href="#-local--real-world">🗺️ Local &amp; Real-world</a> <sub>6</sub></td><td><a href="#-agent-skills-mcp--plugins">🧩 Agent Skills, MCP &amp; Plugins</a> <sub>49</sub></td></tr>
   <tr><td><a href="#-framework-integrations">🔌 Framework Integrations</a> <sub>16</sub></td><td><a href="#-starters--templates">🧰 Starters &amp; Templates</a> <sub>2</sub></td><td><a href="#-tutorials--write-ups">🎓 Tutorials &amp; Write-ups</a> <sub>1</sub></td></tr>
@@ -88,6 +88,7 @@ leaderboard, are at [monid.ai/built-with](https://monid.ai/built-with); that pag
 
 <sub>Content pipelines, rank tracking, and visibility inside AI answers.</sub>
 
+- [1ClickReport](https://www.1clickreport.com) - Shows what a brand's competitors run on Meta and which searches they rank for, next to your own ad and traffic data. `hosted`
 - [agent-seo-kit](https://github.com/Jasper0122/agent-seo-kit) - Four Claude Code skills that run a search pipeline from keyword intake to backlink outreach. `skill` `TypeScript`
 - [Campco](https://github.com/Yurika-Kan/chatathon) - Runs the organic content loop end to end, from competitor research through publishing and A/B tests. `TypeScript` `AINU Chatathon 2026`
 - [Edge Blog](https://www.068800.xyz) - Runs a Cloudflare Workers blog that uses Monid search to gather sources for AI generated scheduled posts. ([Source Code](https://github.com/nyoungo/EdgeBlog)) `hosted` `TypeScript`

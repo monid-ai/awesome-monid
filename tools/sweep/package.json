@@ -9,7 +9,7 @@
     "dry": "node bin/run.mjs --dry-run"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.80.0"
+    "@anthropic-ai/sdk": "^0.91.1"
   },
   "engines": { "node": ">=20" }
 }

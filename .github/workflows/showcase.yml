@@ -39,6 +39,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Check the workflow credentials are configured
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          POSTHOG_API_KEY: ${{ secrets.POSTHOG_API_KEY }}
+          POSTHOG_PROJECT_ID: ${{ secrets.POSTHOG_PROJECT_ID }}
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SWEEP_TOKEN: ${{ secrets.SWEEP_TOKEN }}
+        run: node scripts/check-config.mjs
       - name: Start from the previous reading on showcase-data
         run: bash scripts/pull-data.sh data/github.json data/visits.json
       - name: Remember which projects the page showed before this run
@@ -57,7 +69,7 @@ jobs:
         run: node scripts/build.mjs
       - name: Publish to the showcase-data branch
         run: |
-          bash scripts/publish-data.sh "showcase: refresh GitHub metadata ($(date -u +%F))" data/github.json data/built-with.json data/visits.json
+          bash scripts/publish-data.sh "showcase: refresh GitHub metadata ($(date -u +%F))" data/github.json data/built-with.json data/visits.json data/config.json
       - name: Tell Slack about the new projects
         # A Slack outage must never hold back the data, so this step cannot
         # fail the job.
